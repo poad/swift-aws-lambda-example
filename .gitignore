@@ -9,3 +9,5 @@ cdk.out
 .build
 
 .serena
+
+.DS_Store
