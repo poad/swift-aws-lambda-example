@@ -211,8 +211,8 @@ importers:
         specifier: ^1.97.0
         version: 1.97.0(oxlint-tsgolint@7.0.2009)
       oxlint-plugin-awscdk:
-        specifier: ^1.0.5
-        version: 1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
+        specifier: ^1.0.6
+        version: 1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -1171,8 +1171,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  oxlint-plugin-awscdk@1.0.5:
-    resolution: {integrity: sha512-J/vKWQfAEZ8uPDAIXBAkPnu4B0Jy3/zgGNvkf7ZWulU93rJMJCj6iUHEX8kajlFWPVw3lUXY26YcQaoaxPBsbQ==}
+  oxlint-plugin-awscdk@1.0.6:
+    resolution: {integrity: sha512-NhEm1o5GVeblY/jba9qCpf5PA+eb1syduEjtyTSQ2Jlvady0LVEBRnyxG7qyIYcNLpJK+ZrLGe2fgfVrWOsECQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       oxlint: ^1.69.0
@@ -1805,7 +1805,7 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oxlint-plugin-awscdk@1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)):
+  oxlint-plugin-awscdk@1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)):
     dependencies:
       corsa-oxlint: 1.15.0(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       oxlint: 1.97.0(oxlint-tsgolint@7.0.2009)
